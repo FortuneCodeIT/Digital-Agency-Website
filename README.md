@@ -25,7 +25,7 @@ It focuses on clean UI design, responsiveness, and user-friendly layout suitable
 
 ## 🌐 Live Demo
 
-[View Live Website](https://your-username.github.io/digital-agency-website/)
+[View Live Website]( https://fortunecodeit.github.io/Digital-Agency-Website/)
 
 > Replace the link above with your actual GitHub Pages URL.
 
@@ -52,6 +52,4 @@ Front-End Web Developer
 ## 📄 License
 
 This project is open-source and available for educational and portfolio purposes.
-
-## 📂 Project Structure
 
